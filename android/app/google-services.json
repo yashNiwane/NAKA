@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1021110151054",
+    "project_id": "jobspy-d5ae5",
+    "storage_bucket": "jobspy-d5ae5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021110151054:android:8387ac5ceb60324c3be6df",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1021110151054-t3364d835hh81h5rrrt7m4gt8gh91jjf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp3oemNcEOcq2UVrbhjqzmoK7BxiJbI9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1021110151054-t3364d835hh81h5rrrt7m4gt8gh91jjf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
